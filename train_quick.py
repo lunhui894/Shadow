@@ -66,7 +66,8 @@ QUICK_CONFIG = {
     'compactness': 20,
     
     # Region configuration  
-    'region_bandwidth': 0.3,
+    'region_bandwidth': 0.03,
+    #这里使用0.1到0.01的某个数值应该比较合适
     
     # Texton configuration
     'n_textons': 128,            # number of textons (paper: 128, quick version: 64)
